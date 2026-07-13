@@ -1,0 +1,9 @@
+[submodule "app/src/main/cpp/llama.cpp"]
+	path = app/src/main/cpp/llama.cpp
+	url = https://github.com/ggerganov/llama.cpp.git
+[submodule "app/src/main/cpp/vulkan-headers"]
+	path = app/src/main/cpp/vulkan-headers
+	url = https://github.com/KhronosGroup/Vulkan-Headers.git
+[submodule "app/src/main/cpp/spirv-headers"]
+	path = app/src/main/cpp/spirv-headers
+	url = https://github.com/KhronosGroup/SPIRV-Headers.git

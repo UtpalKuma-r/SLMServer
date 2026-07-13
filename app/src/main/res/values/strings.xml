@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SLMServer</string>
+    <string name="permission_label">Use On-Device SLM Server</string>
+    <string name="permission_description">Allows the application to run AI prompts and load models on your device\'s local Small Language Model.</string>
+</resources>
